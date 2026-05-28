@@ -1,0 +1,32 @@
+{
+  "name": "@rvallecano/backoffice",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "build": "next build",
+    "start": "next start --port 3001",
+    "lint": "eslint .",
+    "test": "jest --config ../../jest.config.cjs --rootDir . --passWithNoTests"
+  },
+  "dependencies": {
+    "@rvallecano/cqrs": "workspace:*",
+    "@rvallecano/domain": "workspace:*",
+    "@rvallecano/event-bus": "workspace:*",
+    "@rvallecano/shared": "workspace:*",
+    "diod": "catalog:",
+    "next": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "reflect-metadata": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "catalog:",
+    "eslint-config-next": "catalog:",
+    "typescript": "catalog:"
+  }
+}

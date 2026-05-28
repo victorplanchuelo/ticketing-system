@@ -1,0 +1,37 @@
+{
+  "name": "rvallecano",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Ticket system and backoffice for A.D. Rayo Vallecano",
+  "type": "module",
+  "packageManager": "pnpm@11.3.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "start": "turbo run start",
+    "lint": "turbo run lint",
+    "lint:fix": "eslint . --fix",
+    "test": "jest --config jest.config.cjs",
+    "test:ci": "jest --config jest.config.cjs --testMatch '**/*.ci.test.ts'",
+    "checks": "pnpm run lint:fix && pnpm run build && pnpm run test"
+  },
+  "devDependencies": {
+    "@codelytv/primitives-type": "^3.1.0",
+    "@faker-js/faker": "^10.1.0",
+    "@next/eslint-plugin-next": "catalog:",
+    "@swc/core": "^1.15.1",
+    "@swc/jest": "^0.2.39",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.10.0",
+    "@types/uuid": "^10.0.0",
+    "eslint": "catalog:",
+    "eslint-config-codely": "^4.5.0",
+    "eslint-config-next": "catalog:",
+    "globals": "^17.3.0",
+    "jest": "^30.2.0",
+    "next-test-api-route-handler": "^5.0.3",
+    "ts-jest": "^29.4.5",
+    "turbo": "^2.9.14",
+    "typescript": "catalog:"
+  }
+}
